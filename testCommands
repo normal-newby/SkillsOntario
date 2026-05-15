@@ -1,0 +1,14 @@
+CARD EmberFox CREATE element fire rarity common price 2 stock 20;
+CARD Random CREATE element water rarity rare price 3 stock 15;
+
+CUSTOMER bob CREATE;
+
+CART bob ADD 4 EmberFox;
+CART bob REMOVE 3 EmberFox;
+CART bob clear;
+
+BUNDLE Starter ADD 1 EmberFox AND 1 Random;
+
+CART bob ADD 1 Starter;
+
+CHECKOUT bob;
